@@ -1,0 +1,2 @@
+Welcome to the Moore-Independent-Proposal wiki!
+[file:///C:/Users/rht98547/Desktop/Independent%20Project%20Proposal_Moore.pdf](file:///C:/Users/rht98547/Desktop/Independent%20Project%20Proposal_Moore.pdf)
